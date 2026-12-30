@@ -11,7 +11,7 @@ A chatbot that answers students' questions about a textbook chapter, using only 
 | `app.py` | Streamlit interface |
 | `evaluate.py` | Test questions and evaluation |
 | `data/chapter3_scheduling.pdf` | Selected textbook chapter |
-| `report.docx` | Short report |
+| `report.pdf` | Short report |
 
 ## Run (Windows, Python 3.11 to 3.13)
 
