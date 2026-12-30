@@ -1,7 +1,3 @@
-"""
-Part 3 (Salma): the graphical user interface.
-Run with:  streamlit run app.py
-"""
 import os
 import tempfile
 

@@ -1,8 +1,3 @@
-"""
-Part 4 (Zakaria and Salma): test the chatbot and evaluate its answers.
-Run with:  python evaluate.py
-10 questions come from the chapter and 2 are unrelated to it.
-"""
 import csv
 
 from langchain_core.prompts import ChatPromptTemplate

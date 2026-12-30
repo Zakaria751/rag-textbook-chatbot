@@ -1,7 +1,3 @@
-"""
-Part 2 (Salma): from the retrieved chunks to a grounded answer.
-question + history -> standalone question -> retrieval -> prompt -> LLM -> answer
-"""
 from dotenv import load_dotenv
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_groq import ChatGroq
@@ -33,14 +29,12 @@ REWRITE_PROMPT = ChatPromptTemplate.from_messages([
 
 
 def load_llm():
-    """Connect to the language model through the Groq API."""
     return ChatGroq(
         model=LLM_MODEL, temperature=0, reasoning_effort="low", max_retries=5
     )
 
 
 def make_standalone(llm, question, history):
-    """Turn a follow-up such as 'why is it better?' into a complete question."""
     if not history:
         return question
     text = "\n".join(f"{m['role']}: {m['content']}" for m in history[-6:])
@@ -49,7 +43,6 @@ def make_standalone(llm, question, history):
 
 
 def answer_question(store, llm, question, history=()):
-    """Run the RAG steps and return (answer, references)."""
     question = make_standalone(llm, question, history)
     chunks = retrieve(store, question)
     if not chunks:                      # unrelated question: the LLM is not called
