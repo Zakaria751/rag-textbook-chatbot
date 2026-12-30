@@ -4,14 +4,14 @@ A chatbot that answers students' questions about a textbook chapter, using only 
 
 **Team:** Zakaria, Salma
 
-| File | Content | Presenter |
-|---|---|---|
-| `indexing.py` | PDF loading, chunking, embeddings, ChromaDB, retrieval | Zakaria |
-| `generation.py` | Prompt, language model, handling unrelated questions | Salma |
-| `app.py` | Streamlit interface | Salma |
-| `evaluate.py` | Test questions and evaluation | Zakaria (Q1-5), Salma (Q6-12) |
-| `data/chapter3_scheduling.pdf` | Selected textbook chapter | |
-| `report.docx` | Short report | |
+| File | Content |
+|---|---|
+| `indexing.py` | PDF loading, chunking, embeddings, ChromaDB, retrieval |
+| `generation.py` | Prompt, language model, handling unrelated questions |
+| `app.py` | Streamlit interface |
+| `evaluate.py` | Test questions and evaluation |
+| `data/chapter3_scheduling.pdf` | Selected textbook chapter |
+| `report.docx` | Short report |
 
 ## Run (Windows, Python 3.11 to 3.13)
 
